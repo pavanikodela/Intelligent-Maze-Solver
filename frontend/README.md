@@ -1,16 +1,167 @@
-# React + Vite
+# 🧩 Intelligent Maze Solver & Pathfinding Analysis Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive web application that generates random mazes and visualizes multiple pathfinding algorithms while comparing their performance using execution time and visited nodes.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 Features
 
-## React Compiler
+- Recursive Backtracking Maze Generation
+- Prim's Maze Generation
+- Breadth First Search (BFS)
+- Depth First Search (DFS)
+- Dijkstra's Algorithm
+- A* Search Algorithm
+- Interactive Start & End Node Selection
+- Algorithm Performance Comparison
+- Execution Time Analysis
+- Visited Nodes Analysis
+- CSV Export
+- Responsive Dashboard
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📷 Screenshots
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Home Page
+
+![Home](docs/images/home.png)
+
+### Generated Maze
+
+![Maze](docs/images/maze.png)
+
+### BFS Pathfinding
+
+![BFS](docs/images/bfs.png)
+
+### Performance Dashboard
+
+![Dashboard](docs/images/dashboard.png)
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+- React.js
+- JavaScript
+- CSS
+- Recharts
+- Axios
+
+### Backend
+- Python
+- Flask
+- Flask-CORS
+
+### Algorithms
+- Recursive Backtracking
+- Prim's Algorithm
+- Breadth First Search
+- Depth First Search
+- Dijkstra
+- A*
+
+---
+
+## 📂 Project Structure
+
+```
+Intelligent-Maze-Solver
+│
+├── backend
+│   ├── algorithms
+│   ├── maze
+│   ├── utils
+│   ├── app.py
+│   └── requirements.txt
+│
+├── frontend
+│   ├── public
+│   ├── src
+│   ├── package.json
+│   └── vite.config.js
+│
+└── README.md
+```
+
+---
+
+## 🚀 Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/pavanikodela/Intelligent-Maze-Solver.git
+```
+
+### Backend
+
+```bash
+cd backend
+
+python -m venv venv
+
+venv\Scripts\activate
+
+pip install -r requirements.txt
+
+python app.py
+```
+
+### Frontend
+
+```bash
+cd frontend
+
+npm install
+
+npm run dev
+```
+
+---
+
+## 📊 Performance Metrics
+
+The application compares algorithms based on:
+
+- Execution Time
+- Number of Visited Nodes
+- Path Length
+
+---
+
+## 👩‍💻 Author
+
+**Pavani Kodela**
+
+GitHub:
+https://github.com/pavanikodela
+
+LinkedIn:
+https://www.linkedin.com/in/pavani-kodela
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+## 📷 Screenshots
+
+### Home Page
+
+![Home](frontend/docs/images/home.png)
+
+### Generated Maze
+
+![Maze](frontend/docs/images/maze.png)
+
+### BFS
+
+![BFS](frontend/docs/images/bfs.png)
+
+### Dashboard
+
+![Dashboard](frontend/docs/images/dashboard.png)
